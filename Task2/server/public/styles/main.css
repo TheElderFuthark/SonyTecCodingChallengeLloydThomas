@@ -1,0 +1,11 @@
+html,body {
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.AppMachine {
+    width: 550px;
+    height: 400px;
+    color: white;
+}
